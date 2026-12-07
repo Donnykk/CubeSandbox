@@ -1,0 +1,103 @@
+pkgs/proto/services/errorcode/v1/errorcode.proto
+  s_8a65e12e489491::t_3c9591bcaf8391 61,87
+web/src/locales/zh-TW/sandboxes.json
+  s_8a65e12e489491::t_122f8e3594e9fc 34
+CubeAPI/src/services/sandboxes.rs
+  s_8a65e12e489491::t_d5e096d3d33c7f 2613-2627
+web/src/locales/zh/sandboxDetail.json
+  s_8a65e12e489491::t_114776a1318a1e 53
+CubeMaster/pkg/service/sandbox/sandbox_quota_test.go
+  s_8a65e12e489491::t_70d6ba0177d2fc 1-90
+Cubelet/services/cubebox/resume_create_e2e_test.go
+  s_8a65e12e489491::t_fd816facc5b371 10,58-59,64-67,69,74,108,126,147,169,280,285,312
+Cubelet/services/cubebox/admission_test.go
+  s_8a65e12e489491::t_9dfeb7c166b9a9 1-419
+CubeMaster/pkg/scheduler/metrics.go
+  s_8a65e12e489491::t_ee9815c481d91e 27,100,286-287
+docs/zh/changelog/index.md
+  s_8a65e12e489491::t_1c733b58a626d3 10
+openapi.yml
+  s_8a65e12e489491::t_ca3d036cd64a7f 161,167
+Cubelet/services/cubebox/paused_replace_gate_test.go
+  s_8a65e12e489491::t_3830b953079ef7 9,37,39
+pkgs/proto/services/errorcode/v1/errorcode.pb.go
+  s_8a65e12e489491::t_db6f811e7d389d 79,150,216,321,370-371
+web/src/locales/en/sandboxDetail.json
+  s_8a65e12e489491::t_9615dca399921a 53
+tests/unittest/unit-test-matrix_test.sh
+  s_8a65e12e489491::t_21848290b9025f 41-42,58
+docs/guide/cubemaster-scheduler-config.md
+  s_8a65e12e489491::t_f61a536e9cf7dd 169-183
+Makefile
+  s_8a65e12e489491::t_0c4caeb2715c05 548-551
+tests/unittest/unit-test-matrix.jq
+  s_8a65e12e489491::t_86d4431daae089 95-98
+web/src/lib/sandboxActionError.test.ts
+  s_8a65e12e489491::t_1aa0222b116202 1-40
+web/src/lib/sandboxActionError.ts
+  s_8a65e12e489491::t_b015e1e709408d 18,42-45
+Cubelet/services/cubebox/admission.go
+  s_8a65e12e489491::t_02e743425659e9 197,200-206,209-214,218-221,223-232,234-236,238,240-244,246,259,267,285,289,291
+  s_8a65e12e489491::t_9af6ddfa15e702 9-13,17,20,25-26,29-32,34-43,45-49,51-52,54-61,63-80,82-88,90-92,94-116,119-123,128-142,145-154,157-171,173,176-177,180-184,187-196,198,207-208,215,237,239
+  s_8a65e12e489491::t_692460ce367368 199,245,247-251,254,256,258,260-266,268-284,286-288,290,292-296
+Cubelet/plugins/cube/internals/cgroup/admission_test.go
+  s_8a65e12e489491::t_a05de82416225e 1-96
+Cubelet/plugins/cube/internals/cgroup/local.go
+  s_8a65e12e489491::t_9e3ade89889e8f 392-396
+web/src/api/generated/schema.ts
+  s_8a65e12e489491::t_ed483bbc9e7749 1825,1834
+docs/changelog/unreleased.md
+  s_8a65e12e489491::t_e7c997cb975883 1-9
+Cubelet/services/cubebox/metric.go
+  s_8a65e12e489491::t_ba1d88158bf4b6 181,206-208
+web/src/locales/zh/sandboxes.json
+  s_8a65e12e489491::t_bcaa46206ab72f 34
+Cubelet/plugins/cube/internals/createid/plugin.go
+  s_8a65e12e489491::t_e55e848eae39a6 45-49,54-55
+web/src/locales/en/sandboxes.json
+  s_8a65e12e489491::t_814145d6dd1d3f 34
+docs/changelog/index.md
+  s_8a65e12e489491::t_da45f3c361b55f 10
+CubeAPI/src/handlers/sandboxes.rs
+  s_8a65e12e489491::t_aa6bfb9f3d1eff 372,378
+Cubelet/services/cubebox/check.go
+  s_8a65e12e489491::t_4869568d1d9a66 11,189-192,194-204
+pkgs/proto/doc/api.md
+  s_8a65e12e489491::t_60cd08653bce88 2255
+CubeMaster/pkg/scheduler/metrics_test.go
+  s_8a65e12e489491::t_b5c7f47dbd7736 101,107-110
+Cubelet/plugins/workflow/engine.go
+  s_8a65e12e489491::t_f8e14e1f165dc6 144-148,575-577,767-768,876-880
+docs/zh/changelog/unreleased.md
+  s_8a65e12e489491::t_c2951572007328 1-9
+Cubelet/services/cubebox/service.go
+  s_8a65e12e489491::t_6bad4fb477dea7 41,533-539,556
+Cubelet/services/cubebox/resume_admission_test.go
+  s_8a65e12e489491::t_3745a04bd217eb 9
+web/src/locales/zh-TW/sandboxDetail.json
+  s_8a65e12e489491::t_83b8a7260808a8 53
+CubeMaster/pkg/service/sandbox/sandbox_run.go
+  s_8a65e12e489491::t_fff6478f10835c 697-707
+docs/zh/guide/cubemaster-scheduler-config.md
+  s_8a65e12e489491::t_e874fa6ebcb56d 197-211
+Cubelet/services/cubebox/local.go
+  s_8a65e12e489491::t_fc0081bca051d8 285-290
+Cubelet/services/cubebox/release_paused_resources_test.go
+  s_8a65e12e489491::t_b2d2884f0823a0 13,24
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.14",
+  "base_commit_sha": "08fed337d07bbaaf532ad3978a2c812e5a7192a7",
+  "prompts": {},
+  "sessions": {
+    "s_8a65e12e489491": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a18b54-f0c0-7303-b319-37a2ddfdf988",
+        "model": "gpt-6-astra"
+      },
+      "human_author": null
+    }
+  }
+}
