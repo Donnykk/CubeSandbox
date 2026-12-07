@@ -1,0 +1,37 @@
+examples/run-code-env-inheritance/Dockerfile
+  s_3a25aea8fffe44::t_53d7db243fff94 7-13
+examples/run-code-env-inheritance/README.md
+  s_3a25aea8fffe44::t_a35927931649dc 5,28-42
+examples/run-code-env-inheritance/lightweight-code-interpreter/server.py
+  s_3a25aea8fffe44::t_211736e674001c 24,28,160,167,444-466,479,493-506,517-521,527
+examples/run-code-env-inheritance/lightweight-code-interpreter/launch.py
+  s_8a65e12e489491::t_1d5f3a459251a6 1-107
+examples/run-code-env-inheritance/tests/test_launch.py
+  s_8a65e12e489491::t_0f4ebd43c2fcc6 1-238
+examples/run-code-env-inheritance/tests/test_startup.py
+  s_8a65e12e489491::t_efcb97fc9a0692 1-129
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.14",
+  "base_commit_sha": "d95922f4895d65905247be1ec2bbc85f8ce5a4b4",
+  "prompts": {},
+  "sessions": {
+    "s_3a25aea8fffe44": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a1ed31-b55f-7b01-908a-f67c63a094ef",
+        "model": "gpt-6.1-sol"
+      },
+      "human_author": "Tang Pengcheng <donnykk9527@gmail.com>"
+    },
+    "s_8a65e12e489491": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a18b54-f0c0-7303-b319-37a2ddfdf988",
+        "model": "unknown"
+      },
+      "human_author": "Tang Pengcheng <donnykk9527@gmail.com>"
+    }
+  }
+}
