@@ -1,0 +1,69 @@
+Cubelet/plugins/cube/internals/cgroup/admission_test.go
+  s_8a65e12e489491::t_1d6e889412a281 1-36
+Cubelet/services/cubebox/admission_test.go
+  s_8a65e12e489491::t_061d926c281462 18,41-43,49-51,65-68,80-82,84-89,103-105,107-112,152-163,166-167,170-171,179-181,186-189,228-229,238-241,246-254,256-266,268-278,280-284,287-313,315-323
+  s_8a65e12e489491::t_4cce93a33e6d4d 194-221,255,267,279,285-286,314
+  s_8a65e12e489491::t_0af0231d55ab7e 1-17,19-40,44-48,52-64,69-79,83,90-102,106,113-151,164-165,168-169,172-178,182-185,190-193,222-227,230-237,242-245,324
+Cubelet/services/cubebox/admission.go
+  s_8a65e12e489491::t_0c75c167df1240 1-198,200,204
+  s_8a65e12e489491::t_5a4c66e34716ac 199
+  s_8a65e12e489491::t_1a9794752329ec 201-203
+  s_8a65e12e489491::t_c85fc5730fead5 205-207
+  s_8a65e12e489491::t_89c09c8e51b91c 208-222,225,227,229-267
+CubeMaster/pkg/errorcode/error.go
+  s_8a65e12e489491::t_98944dfebfefed 285-287
+CubeMaster/pkg/service/sandbox/sandbox_run.go
+  s_8a65e12e489491::t_fff6478f10835c 697-707
+Cubelet/plugins/cube/internals/cgroup/local.go
+  s_8a65e12e489491::t_9e3ade89889e8f 392-396
+Cubelet/plugins/cube/internals/createid/plugin.go
+  s_8a65e12e489491::t_e55e848eae39a6 45-49,54-55
+Cubelet/plugins/workflow/engine.go
+  s_8a65e12e489491::t_bbbaa1188c69a8 144-148,765-766
+Cubelet/services/cubebox/cube_container_create.go
+  s_8a65e12e489491::t_6620f49af8a84b 712-716
+Cubelet/services/cubebox/local.go
+  s_8a65e12e489491::t_10c4b15bc6101a 285-289
+Cubelet/services/cubebox/metric.go
+  s_8a65e12e489491::t_ba1d88158bf4b6 181,206-208
+Cubelet/services/cubebox/paused_replace_gate_test.go
+  s_8a65e12e489491::t_3830b953079ef7 9,38
+Cubelet/services/cubebox/resume_admission_test.go
+  s_8a65e12e489491::t_3745a04bd217eb 9
+Cubelet/services/cubebox/resume_create_e2e_test.go
+  s_8a65e12e489491::t_fd816facc5b371 10,58-59,64-67,69,74,108,126,147,169,285,312
+Cubelet/services/cubebox/service.go
+  s_8a65e12e489491::t_6bad4fb477dea7 41,533-539,556
+docs/changelog/v0.8.0.md
+  s_8a65e12e489491::t_fcb176c12df44a 110-111
+docs/guide/cubemaster-scheduler-config.md
+  s_8a65e12e489491::t_f61a536e9cf7dd 169-183
+docs/zh/changelog/v0.8.0.md
+  s_8a65e12e489491::t_332b0779e87389 110-111
+docs/zh/guide/cubemaster-scheduler-config.md
+  s_8a65e12e489491::t_e874fa6ebcb56d 197-211
+pkgs/proto/doc/api.md
+  s_8a65e12e489491::t_60cd08653bce88 2255
+pkgs/proto/services/errorcode/v1/errorcode.pb.go
+  s_8a65e12e489491::t_db6f811e7d389d 79,150,216,321,370-371
+pkgs/proto/services/errorcode/v1/errorcode.proto
+  s_8a65e12e489491::t_3c9591bcaf8391 61,87
+CubeMaster/pkg/service/sandbox/sandbox_quota_test.go
+  s_8a65e12e489491::t_70d6ba0177d2fc 1-89
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.14",
+  "base_commit_sha": "1824aa49b24109abb27dd9847bcdd14714893579",
+  "prompts": {},
+  "sessions": {
+    "s_8a65e12e489491": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a18b54-f0c0-7303-b319-37a2ddfdf988",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "Tang Pengcheng <donnykk9527@gmail.com>"
+    }
+  }
+}
