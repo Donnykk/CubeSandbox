@@ -5,6 +5,7 @@ CubeMaster/pkg/templatecenter/snapshot_inventory_error_test.go
 CubeMaster/pkg/task/destroy_retry_test.go
   s_8a65e12e489491::t_7b6b9bb6ee0c05 1-31,34-43,49-64
   s_8a65e12e489491::t_3b55dc547f05b0 65-68
+  s_8a65e12e489491::t_b22c1211b99bf8 32-33,44-48
 CubeMaster/pkg/service/sandbox/sandbox_info.go
   s_74fb342aa2fc18::t_806ba070f11639 182
 CubeMaster/pkg/sandboxspec/store.go
@@ -12,6 +13,7 @@ CubeMaster/pkg/sandboxspec/store.go
   s_74fb342aa2fc18::t_9d573854c2fdf6 72-84,408-429,440-446
 CubeMaster/pkg/service/sandbox/destroy_recovery_test.go
   s_8a65e12e489491::t_ba61cd76e63a45 1-31,33-73,78-90,94-109
+  s_8a65e12e489491::t_0a2787a10f4b35 32,74-77,91-93
 CubeMaster/pkg/templatecenter/sandbox_spec_delete_mysql_test.go
   s_8a65e12e489491::t_6b18d5cc9ea844 1-62
 CubeMaster/pkg/service/sandbox/sandbox_remove.go
@@ -23,6 +25,7 @@ CubeMaster/pkg/service/httpservice/cube/snapshot_worker_error_test.go
   s_8a65e12e489491::t_d34568e094116c 1-44
 docs/master-lifecycle-recovery.md
   s_8a65e12e489491::t_aacccfd0741e12 1-21,23-29,33-37
+  s_8a65e12e489491::t_a84c480571c66d 22,30-32
 CubeMaster/pkg/service/sandbox/sandbox_remove_test.go
   s_74fb342aa2fc18::t_31bd7d62876c7e 23,52-54,98-132
 CubeMaster/pkg/templatecenter/store.go
