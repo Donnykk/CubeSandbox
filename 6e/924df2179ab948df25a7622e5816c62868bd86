@@ -1,0 +1,67 @@
+Cubelet/services/cubebox/rollback.go
+  s_6adc3647b3cce1::t_d9ea81603991cf 272,334
+Cubelet/services/cubebox/snapshot_runtime_binding.go
+  s_6adc3647b3cce1::t_d9ea81603991cf 17-18,21-29
+  s_af669db2e00c43::t_ea49ca9eb0c97a 10,14,19-20,30-34
+Cubelet/services/cubebox/cleanup_template_keep_test.go
+  s_af669db2e00c43::t_ea49ca9eb0c97a 14,116-178
+  s_6adc3647b3cce1::t_a34a208b33a1d6 81-115
+Cubelet/services/cubebox/service.go
+  s_af669db2e00c43::t_ea49ca9eb0c97a 1350-1364
+Cubelet/services/cubebox/guest_metrics_epoch_test.go
+  s_6adc3647b3cce1::t_c8c3828bbf12a5 149-151,173
+  s_6adc3647b3cce1::t_0da6cdf6e67315 5,15-17,90,96-97,122,127,137,141,145-148,155,158-172,174-208
+Cubelet/services/cubebox/guest_metrics_epoch.go
+  s_6adc3647b3cce1::t_d9ea81603991cf 66,78-81,83,95,111,113-114,116
+CubeMaster/pkg/templatecenter/snapshot_runtime_ref.go
+  s_af669db2e00c43::t_240d055ed2d4a2 11,57-60,233-240,280,282,349-350,399,510-523,546,595-616,621-635,659-664,683-685
+Cubelet/services/cubebox/template_ops.go
+  s_6adc3647b3cce1::t_d9ea81603991cf 1046,1049
+  s_6adc3647b3cce1::t_a34a208b33a1d6 1047,1050,1052-1059
+  s_af669db2e00c43::t_ea49ca9eb0c97a 1036-1038,1043-1045,1048,1051,1060-1061
+Cubelet/services/cubebox/pause_cow.go
+  s_6adc3647b3cce1::t_a34a208b33a1d6 142-143,246
+Cubelet/pkg/store/cubebox/memory_lineage.go
+  s_6adc3647b3cce1::t_c8c3828bbf12a5 145,150-155,233-234,236-237,239-241
+  s_6adc3647b3cce1::t_79ffde3079e1db 8,16-17,31-33,44,83-99,138-144,146-149,156-179,200-201,238,242-243,287
+CubeMaster/pkg/templatecenter/snapshot_runtime_ref_test.go
+  s_af669db2e00c43::t_4e93340170de8c 8,12,15,18-134
+CubeMaster/pkg/base/constants/constants.go
+  s_af669db2e00c43::t_6d98bd00cbf0fb 101
+CubeMaster/pkg/service/sandbox/util.go
+  s_af669db2e00c43::t_eaf04218d75e71 1147
+CubeMaster/pkg/service/sandbox/util_test.go
+  s_af669db2e00c43::t_0b9e1ae8d2b801 329,345-347
+CubeMaster/pkg/templatecenter/snapshot_tombstone_test.go
+  s_af669db2e00c43::t_0555bf155b8790 657,665,675,680,685,691-696
+Cubelet/pkg/constants/const.go
+  s_af669db2e00c43::t_ee6f1e35a81dca 207
+Cubelet/services/cubebox/pause_cow_test.go
+  s_af669db2e00c43::t_186da7fd892722 555-558,570-572
+tests/e2e/sdk_compat/cases/lifecycle/test_snapshot_delete_reference.py
+  s_af669db2e00c43::t_09f8e45f68a152 187-254
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.14",
+  "base_commit_sha": "6e924df2179ab948df25a7622e5816c62868bd86",
+  "prompts": {},
+  "sessions": {
+    "s_6adc3647b3cce1": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a23e8d-84c4-7a21-8159-24f393cdca19",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": null
+    },
+    "s_af669db2e00c43": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27315-f203-7021-9391-ace02509219d",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Tang Pengcheng <donnykk9527@gmail.com>"
+    }
+  }
+}
