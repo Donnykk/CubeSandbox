@@ -1,0 +1,52 @@
+CubeMaster/pkg/templatecenter/snapshot_runtime_ref_test.go
+  s_af669db2e00c43::t_4e93340170de8c 8,12,15,18-134
+Cubelet/pkg/store/cubebox/memory_lineage.go
+  s_af669db2e00c43::t_3c0c80500cdd04 15-16
+  s_af669db2e00c43::t_0516ed6319c154 78-94,136-144
+Cubelet/services/cubebox/service.go
+  s_af669db2e00c43::t_ea49ca9eb0c97a 1350-1364
+Cubelet/services/cubebox/cleanup_template_keep_test.go
+  s_af669db2e00c43::t_ea49ca9eb0c97a 14,81-143
+Cubelet/services/cubebox/snapshot_runtime_binding.go
+  s_af669db2e00c43::t_ea49ca9eb0c97a 10,14,17-31
+CubeMaster/pkg/templatecenter/snapshot_runtime_ref.go
+  s_af669db2e00c43::t_240d055ed2d4a2 11,57-60,233-240,280,282,349-350,399,510-523,546,595-616,621-635,659-664,683-685
+Cubelet/services/cubebox/template_ops.go
+  s_af669db2e00c43::t_ea49ca9eb0c97a 1036-1038,1043-1054
+CubeMaster/pkg/base/constants/constants.go
+  s_af669db2e00c43::t_5f5b6c91f2469e 101
+CubeMaster/pkg/service/sandbox/util.go
+  s_af669db2e00c43::t_2d130e5e390cda 1147
+CubeMaster/pkg/service/sandbox/util_test.go
+  s_af669db2e00c43::t_998b18c7ed7ada 329,345-347
+CubeMaster/pkg/templatecenter/snapshot_tombstone_test.go
+  s_af669db2e00c43::t_ad09ad9da5dfc5 657,665,675,680,685,691-696
+Cubelet/pkg/constants/const.go
+  s_af669db2e00c43::t_5cfb6c90a64056 207
+Cubelet/services/cubebox/guest_metrics_epoch.go
+  s_af669db2e00c43::t_f46da85ce07e93 89,105
+Cubelet/services/cubebox/guest_metrics_epoch_test.go
+  s_af669db2e00c43::t_35e8801ecd753b 129,133,146
+Cubelet/services/cubebox/pause_cow.go
+  s_af669db2e00c43::t_8d376ce9afd81d 244
+Cubelet/services/cubebox/pause_cow_test.go
+  s_af669db2e00c43::t_f22d060892b5b2 555-558,570-572
+Cubelet/services/cubebox/rollback.go
+  s_af669db2e00c43::t_2bca3c22a06c95 333
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.14",
+  "base_commit_sha": "da201c3ee386717222775e5c93c0f0f4855908d6",
+  "prompts": {},
+  "sessions": {
+    "s_af669db2e00c43": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27315-f203-7021-9391-ace02509219d",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Tang Pengcheng <donnykk9527@gmail.com>"
+    }
+  }
+}
