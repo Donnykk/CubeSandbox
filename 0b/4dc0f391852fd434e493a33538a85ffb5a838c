@@ -1,0 +1,64 @@
+CubeMaster/pkg/templatecenter/snapshot_runtime_ref.go
+  s_af669db2e00c43::t_240d055ed2d4a2 11,57-60,233-240,280,282,349-350,399,510-523,546,595-616,621-635,659-664,683-685
+Cubelet/services/cubebox/template_ops.go
+  s_af669db2e00c43::t_ea49ca9eb0c97a 1036-1038,1043-1046,1048,1051,1060-1061
+  s_6adc3647b3cce1::t_a34a208b33a1d6 1047,1049-1050,1052-1059
+Cubelet/services/cubebox/pause_cow.go
+  s_6adc3647b3cce1::t_a34a208b33a1d6 142-143,246
+CubeMaster/pkg/templatecenter/snapshot_runtime_ref_test.go
+  s_af669db2e00c43::t_4e93340170de8c 8,12,15,18-134
+Cubelet/services/cubebox/service.go
+  s_af669db2e00c43::t_ea49ca9eb0c97a 1350-1364
+Cubelet/pkg/store/cubebox/memory_lineage.go
+  s_af669db2e00c43::t_33440a94e65f50 15-16
+  s_af669db2e00c43::t_8344264ed57447 78-94,136-144
+Cubelet/services/cubebox/cleanup_template_keep_test.go
+  s_af669db2e00c43::t_ea49ca9eb0c97a 14,116-178
+  s_6adc3647b3cce1::t_a34a208b33a1d6 81-115
+Cubelet/services/cubebox/snapshot_runtime_binding.go
+  s_af669db2e00c43::t_ea49ca9eb0c97a 10,14,17-31
+CubeMaster/pkg/base/constants/constants.go
+  s_af669db2e00c43::t_e7d7b1774f867b 101
+CubeMaster/pkg/service/sandbox/util.go
+  s_af669db2e00c43::t_0160c1806b64a8 1147
+CubeMaster/pkg/service/sandbox/util_test.go
+  s_af669db2e00c43::t_dea71647aafdf5 329,345-347
+CubeMaster/pkg/templatecenter/snapshot_tombstone_test.go
+  s_af669db2e00c43::t_33cc4502e19e20 657,665,675,680,685,691-696
+Cubelet/pkg/constants/const.go
+  s_af669db2e00c43::t_c59195d29b3efe 207
+Cubelet/services/cubebox/guest_metrics_epoch.go
+  s_af669db2e00c43::t_0e24cb60417a75 89,105
+Cubelet/services/cubebox/guest_metrics_epoch_test.go
+  s_af669db2e00c43::t_8984cb8e8e34da 129,133,146
+Cubelet/services/cubebox/pause_cow_test.go
+  s_af669db2e00c43::t_0b8f5ec8d07a0c 555-558,570-572
+Cubelet/services/cubebox/rollback.go
+  s_af669db2e00c43::t_a9540f8c7a10cf 333
+tests/e2e/sdk_compat/cases/lifecycle/test_snapshot_delete_reference.py
+  s_af669db2e00c43::t_aea9d8ac31e5b6 187-254
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.14",
+  "base_commit_sha": "0b4dc0f391852fd434e493a33538a85ffb5a838c",
+  "prompts": {},
+  "sessions": {
+    "s_6adc3647b3cce1": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a23e8d-84c4-7a21-8159-24f393cdca19",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": null
+    },
+    "s_af669db2e00c43": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a27315-f203-7021-9391-ace02509219d",
+        "model": "gpt-6.3-astra"
+      },
+      "human_author": "Tang Pengcheng <donnykk9527@gmail.com>"
+    }
+  }
+}
